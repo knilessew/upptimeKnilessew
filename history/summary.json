@@ -6,9 +6,9 @@
     "slug": "alpacamundo-prd",
     "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.59%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
     "time": 722,
     "timeDay": 416,
@@ -21,8 +21,7 @@
       "2026-03-08": 39,
       "2026-04-24": 118,
       "2026-08-17": 49,
-      "2026-09-29": 18,
-      "2026-12-10": 6
+      "2026-09-29": 18
     }
   },
   {
